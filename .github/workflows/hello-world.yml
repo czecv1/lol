@@ -1,0 +1,11 @@
+name: Hello world
+
+on: [issue_comment]
+
+permissions: {}
+
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello-world
